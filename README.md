@@ -25,14 +25,14 @@ An empirical platform for measuring how humans judge AI-generated news on dual a
 - Repo: <https://github.com/aloth/JudgeGPT>
 - Demo: <https://judgegpt.streamlit.app/>
 - Preprints: <https://arxiv.org/abs/2601.21963>, <https://arxiv.org/abs/2601.22871>, <https://arxiv.org/abs/2404.03021>
-- Zenodo: <https://doi.org/10.5281/zenodo.18703385>
+- Zenodo: <https://doi.org/10.5281/zenodo.18703384>
 
 #### RogueGPT
 A controlled stimulus generation engine for synthetic news and misinformation research.
 
 - Repo: <https://github.com/aloth/RogueGPT>
 - Preprints: <https://arxiv.org/abs/2601.21963>, <https://arxiv.org/abs/2601.22871>, <https://arxiv.org/abs/2404.03021>
-- Zenodo: <https://doi.org/10.5281/zenodo.18703138>
+- Zenodo: <https://doi.org/10.5281/zenodo.18703137>
 
 #### Origin Lens
 A privacy-first mobile framework for on-device image provenance verification using C2PA and related signals.
@@ -47,13 +47,13 @@ An expert survey on GenAI disinformation threats, reproducible provenance, and m
 - Repo: <https://github.com/aloth/verification-crisis>
 - Survey: <https://forms.gle/BCwYFtfqxmZewkL97>
 - Preprint: <https://arxiv.org/abs/2602.02100>
-- Zenodo: <https://doi.org/10.5281/zenodo.18703601>
+- Zenodo: <https://doi.org/10.5281/zenodo.18703600>
 
 #### CRED-1
 A credibility-oriented dataset and infrastructure layer for source-level information integrity research.
 
 - Repo: <https://github.com/aloth/cred-1>
-- Dataset: <https://doi.org/10.5281/zenodo.18769460>
+- Dataset: <https://doi.org/10.5281/zenodo.18769459>
 - Preprint / paper page: <https://doi.org/10.2139/ssrn.6448466>
 
 ## What lives here
@@ -83,10 +83,10 @@ Current pages:
 
 ## Datasets
 
-- RogueGPT: <https://doi.org/10.5281/zenodo.18703138>
-- JudgeGPT: <https://doi.org/10.5281/zenodo.18703385>
-- Expert Survey / verification-crisis: <https://doi.org/10.5281/zenodo.18703601>
-- CRED-1: <https://doi.org/10.5281/zenodo.18769460>
+- RogueGPT: <https://doi.org/10.5281/zenodo.18703137>
+- JudgeGPT: <https://doi.org/10.5281/zenodo.18703384>
+- Expert Survey / verification-crisis: <https://doi.org/10.5281/zenodo.18703600>
+- CRED-1: <https://doi.org/10.5281/zenodo.18769459>
 
 ## Current Preprints and Paper Links
 
