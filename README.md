@@ -1,5 +1,7 @@
 # Agentic AI & Information Integrity
 
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+
 A public research hub connecting projects, papers, datasets, and artifacts around:
 
 - agentic AI
