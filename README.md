@@ -25,7 +25,7 @@ This repository is the **top-level entry point** for a broader research program.
 An empirical platform for measuring how humans judge AI-generated news on dual axes: source attribution and authenticity.
 
 - Repo: <https://github.com/aloth/JudgeGPT>
-- Demo: <https://judgegpt.streamlit.app/>
+- Demo: <https://judgegpt.alexloth.com/>
 - Preprints: <https://arxiv.org/abs/2601.21963>, <https://arxiv.org/abs/2601.22871>, <https://arxiv.org/abs/2404.03021>
 - Zenodo: <https://doi.org/10.5281/zenodo.18703384>
 

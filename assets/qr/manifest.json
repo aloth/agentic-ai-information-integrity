@@ -55,7 +55,7 @@
       "id": "judgegpt-live-app",
       "title": "JudgeGPT Live App",
       "description": "Direct QR target for the live JudgeGPT demo.",
-      "url": "https://judgegpt.streamlit.app/",
+      "url": "https://judgegpt.alexloth.com/",
       "png": "assets/qr/judgegpt-live-app.png",
       "svg": "assets/qr/judgegpt-live-app.svg"
     },
